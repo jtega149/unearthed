@@ -49,9 +49,9 @@ const renderGifts = async () => {
 }
 
 let requestedUrl = window.location.href.split('/').pop()
-console.log('requestedUrl: ', requestedUrl)
 if (requestedUrl) {
     window.location.href = '../404.html'
+    console.log('requestedUrl: ', requestedUrl)
 }
 else {
     renderGifts()
